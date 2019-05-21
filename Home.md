@@ -143,7 +143,7 @@ Una vez abierto el correspondiente fichero, con un bucle **for** el programa imp
 
 El programa vuelve al menú de opciones.
 
-
+![](https://user-images.githubusercontent.com/36919773/58125315-95705a00-7c10-11e9-96ec-d662d7ca3855.png)
 
 
 
