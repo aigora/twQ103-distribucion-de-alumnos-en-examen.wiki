@@ -1,7 +1,7 @@
 # DISTRIBUCIÓN DE ALUMNOS EN UN AULA DE EXAMEN
-El trabajo consiste en la distribución de una cantidad de alumnos, máximo 416, en un mismo aula donde se realizarán varias pruebas simultáneamente. Para ello, se realizará un registro previo de los alumnos. Cuando el alumno llegue a la clase se identificará y el programa le imprimirá su examen correspondiente (el de la materia que le toque realizar) y le indicará la butaca que le corresponde en la sala, de manera que no haya exámenes iguales en sitios contiguos. Se basa en el método de la UNED.
-Usaremos las librerias y definiremos las variables:
 
+El trabajo consiste en la distribución de una cantidad de alumnos, máximo 416, en un mismo aula donde se realizarán varias pruebas simultáneamente. Para ello, se realizará un registro previo de los alumnos. Cuando el alumno llegue a la clase se identificará y el programa le imprimirá su examen correspondiente (el de la materia que le toque realizar) y le indicará la butaca que le corresponde en la sala, de manera que no haya exámenes iguales en sitios contiguos. Se basa en el método de la UNED.
+Usaremos las librerías y definiremos las variables:
 `
 #include <stdio.h>
 #include <string.h>
@@ -26,7 +26,9 @@ El programa comienza leyendo el fichero **REGISTRO.txt** y guardando todos los d
 
 Gracias a un contador: **nalumnos**, que empieza en cero y va aumentando su valor por cada línea leída en el fichero, se guardará cada estructura completa dentro del vector `registro_alumno[NUMERO_ALUMNOS_MAX]` en distintas posiciones.
 
-El programa continúa con la función `char menu();`, que imprime el menú de opciones. Las tres opciones posibles para seguir el programa son, registrarse, iniciar sesión o salir y pide al usuario la elección de una de estas para continuar. La función devuelve la opción elegida.
+El programa continúa con la función `char menu();`, que imprime el menú de opciones. Las tres opciones posibles para seguir el programa son: registrarse, iniciar sesión o salir y pide al usuario la elección de una de estas para continuar. La función devuelve la opción elegida.
+
+
 
 En un bucle **do-while** introducimos la función  `char menu();` como base del programa y a partir de ahí, desplegamos un condicional **switch-case**. Según la opción elegida continuará el programa de una forma u otra.
 
@@ -89,10 +91,9 @@ El programa pide al usuario el numero de matrícula y la contraseña, y los comp
 Una vez los datos introducidos sean correctos se iniciará la sesión.
 
 A continuación, el programa imprimirá el número de butaca correspondiente `registro_alumno[nalumnos].posicion`, así como su posición en el aula. Para ello, usaremos la función:
- `void tableroAula(int nbutaca)` 
-Que imprime una matriz indicando el numero de cada fila, así como, la posición y el valor de la butaca asignada. 
+ `void tableroAula(int nbutaca)` , que imprime una matriz indicando el numero de cada fila, así como, la posición y el valor de la butaca asignada. 
 
-Una vez el usuario sabe su numero de butaca, el programa pasará a imprimir por pantalla el examen correspondiente a la asignatura de la que se va a examinar. Para ello, con un **switch-case** por el que pasaremos el valor de `registro_alumno[nalumnos].asignatura` el programa abrirá el fichero (en modo lectura) correspondiente al examen de dicha asignatura:
+Una vez el usuario sabe su numero de butaca, el programa pasará a imprimir por pantalla el examen correspondiente a la asignatura de la que se va a examinar. Para ello, con un **switch-case** por el que pasaremos el valor de `registro_alumno[nalumnos].asignatura`. El programa abrirá el fichero (en modo lectura) correspondiente al examen de dicha asignatura:
 
 	`switch(registro_alumno[j].asignatura){
 
@@ -120,6 +121,10 @@ Una vez el usuario sabe su numero de butaca, el programa pasará a imprimir por 
 `
 
 Una vez abierto el correspondiente fichero, con un bucle **for** el programa imprimirá por pantalla caracter a caracter todo el contenido de estos ficheros.
+
+## Si elige la opción C: Salir.
+
+El programa vuelve al menú de opciones.
 
 
 
