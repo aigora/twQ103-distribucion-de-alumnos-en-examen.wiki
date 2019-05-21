@@ -28,9 +28,10 @@ Gracias a un contador: **nalumnos**, que empieza en cero y va aumentando su valo
 
 El programa continúa con la función `char menu();`, que imprime el menú de opciones. Las tres opciones posibles para seguir el programa son: registrarse, iniciar sesión o salir y pide al usuario la elección de una de estas para continuar. La función devuelve la opción elegida.
 
-
+![](https://user-images.githubusercontent.com/36919773/58122439-f2b4dd00-7c09-11e9-87ed-38acf05bc851.png)
 
 En un bucle **do-while** introducimos la función  `char menu();` como base del programa y a partir de ahí, desplegamos un condicional **switch-case**. Según la opción elegida continuará el programa de una forma u otra.
+
 
 ## Si elige la opción A: Registro.
 
@@ -47,9 +48,14 @@ Los datos que debe introducir son:
 
 El programa comparará ambas contraseñas con un bucle **do-while** ayudándose de la librería **string.h** y la función **strcmp ** que compara cadenas de caracteres. En el caso de que las contraseñas no coincidan el programa imprimirá por pantalla un mensaje indicando que no coinciden y las volverá a pedir. Se realizará esta acción hasta que ambas coincidan.
 
+![](https://user-images.githubusercontent.com/36919773/58122918-f09f4e00-7c0a-11e9-8a98-1bb920382796.png)
+
 8. Asignatura
 
 Si la asignatura introducida no corresponde con las disponibles, el programa pedirá la asignatura reiteradamente hasta que esa sea correcta.
+
+![](https://user-images.githubusercontent.com/36919773/58122963-0ad92c00-7c0b-11e9-8bbe-c4202bf5c181.png)
+
 Según la asignatura introducida el programa calculará su posición (que utilizaremos mas tarde), gracias a un **switch-case** y distintos contadores y la guardará en la estructura anterior `registro_alumno[nalumnos].posicion`:
 
 `switch (registro_alumno[nalumnos].asignatura){
@@ -81,17 +87,26 @@ Según la asignatura introducida el programa calculará su posición (que utiliz
 	break;}
 	}`
 
-
 Cuando todos los datos estén introducidos correctamente, se escribirán todos los datos guardados en la estructura, en el fichero **REGISTRO.txt** con ayuda de un bucle **for** y el contador **nalumnos**.
 
 ## Si elige la opción B: Iniciar sesión.
 
-El programa pide al usuario el numero de matrícula y la contraseña, y los comparará con los datos guardados en la estructura anterior. En el caso de que no coincidan, el programa volverá a solicitarlos y dará la opción de recuperar la contraseña mediante el correo electrónico, si elige esta opción el programa le proporcionará su contraseña para volver a introducirla junto al número de matrícula. 
+El programa pide al usuario el numero de matrícula y la contraseña, y los comparará con los datos guardados en la estructura anterior.
+
+![](https://user-images.githubusercontent.com/36919773/58123003-217f8300-7c0b-11e9-8bbf-0a07f762ccb8.png)
+
+En el caso de que no coincidan, el programa volverá a solicitarlos y dará la opción de recuperar la contraseña mediante el correo electrónico, si elige esta opción el programa le proporcionará su contraseña para volver a introducirla junto al número de matrícula. 
+
+![](https://user-images.githubusercontent.com/36919773/58124633-fb5be200-7c0e-11e9-9999-a88d0b5c55f9.png)
 
 Una vez los datos introducidos sean correctos se iniciará la sesión.
 
+![](https://user-images.githubusercontent.com/36919773/58123011-26dccd80-7c0b-11e9-8447-764b7199aab6.png)
+
 A continuación, el programa imprimirá el número de butaca correspondiente `registro_alumno[nalumnos].posicion`, así como su posición en el aula. Para ello, usaremos la función:
  `void tableroAula(int nbutaca)` , que imprime una matriz indicando el numero de cada fila, así como, la posición y el valor de la butaca asignada. 
+
+![](https://user-images.githubusercontent.com/36919773/58123031-322ff900-7c0b-11e9-95fa-f6183d87cd82.png)
 
 Una vez el usuario sabe su numero de butaca, el programa pasará a imprimir por pantalla el examen correspondiente a la asignatura de la que se va a examinar. Para ello, con un **switch-case** por el que pasaremos el valor de `registro_alumno[nalumnos].asignatura`. El programa abrirá el fichero (en modo lectura) correspondiente al examen de dicha asignatura:
 
@@ -121,6 +136,8 @@ Una vez el usuario sabe su numero de butaca, el programa pasará a imprimir por 
 `
 
 Una vez abierto el correspondiente fichero, con un bucle **for** el programa imprimirá por pantalla caracter a caracter todo el contenido de estos ficheros.
+
+![](https://user-images.githubusercontent.com/36919773/58123038-3825da00-7c0b-11e9-9959-9538dbb46091.png)
 
 ## Si elige la opción C: Salir.
 
