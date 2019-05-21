@@ -1,4 +1,4 @@
-# DISTRIBUCION DE ALUMNOS EN UN AULA DE EXAMEN``
+# DISTRIBUCIÓN DE ALUMNOS EN UN AULA DE EXAMEN
 El trabajo consiste en la distribución de una cantidad de alumnos, máximo 416, en un mismo aula donde se realizarán varias pruebas simultáneamente. Para ello, se realizará un registro previo de los alumnos. Cuando el alumno llegue a la clase se identificará y el programa le imprimirá su examen correspondiente (el de la materia que le toque realizar) y le indicará la butaca que le corresponde en la sala, de manera que no haya exámenes iguales en sitios contiguos. Se basa en el método de la UNED.
 Usaremos las librerias y definiremos las variables:
 
