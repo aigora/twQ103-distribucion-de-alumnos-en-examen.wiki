@@ -145,7 +145,9 @@ El programa vuelve al menú de opciones.
 
 ![](https://user-images.githubusercontent.com/36919773/58125315-95705a00-7c10-11e9-96ec-d662d7ca3855.png)
 
+## DIAGRAMA DE FLUJO:
 
+![](https://user-images.githubusercontent.com/36919773/58126163-95715980-7c12-11e9-8b17-76574015cdfe.png)
 
 
 
