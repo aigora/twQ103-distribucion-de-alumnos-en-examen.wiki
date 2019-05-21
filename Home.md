@@ -93,15 +93,13 @@ Cuando todos los datos estén introducidos correctamente, se escribirán todos l
 
 El programa pide al usuario el numero de matrícula y la contraseña, y los comparará con los datos guardados en la estructura anterior.
 
-![](https://user-images.githubusercontent.com/36919773/58123003-217f8300-7c0b-11e9-8bbf-0a07f762ccb8.png)
+![](https://user-images.githubusercontent.com/36919773/58123011-26dccd80-7c0b-11e9-8447-764b7199aab6.png)
 
 En el caso de que no coincidan, el programa volverá a solicitarlos y dará la opción de recuperar la contraseña mediante el correo electrónico, si elige esta opción el programa le proporcionará su contraseña para volver a introducirla junto al número de matrícula. 
 
 ![](https://user-images.githubusercontent.com/36919773/58124633-fb5be200-7c0e-11e9-9999-a88d0b5c55f9.png)
 
 Una vez los datos introducidos sean correctos se iniciará la sesión.
-
-![](https://user-images.githubusercontent.com/36919773/58123011-26dccd80-7c0b-11e9-8447-764b7199aab6.png)
 
 A continuación, el programa imprimirá el número de butaca correspondiente `registro_alumno[nalumnos].posicion`, así como su posición en el aula. Para ello, usaremos la función:
  `void tableroAula(int nbutaca)` , que imprime una matriz indicando el numero de cada fila, así como, la posición y el valor de la butaca asignada. 
